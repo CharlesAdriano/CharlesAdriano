@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @CharlesAdriano
-- 👀 I’m interested in work with code and infrastructure.
-- 🌱 I’m currently learning MySQL, Python, HTML and CSS at Sololearnig etc.
+- 👀 I’m interested in work with code.
+- 🌱 I’m currently learning Python, Java etc.
 
 - 📫 How to reach me: Here in GitHub.
 
